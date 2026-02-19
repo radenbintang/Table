@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order List Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Checkbox harus di luar & sebelum .dashboard-container -->
+    <input type="checkbox" id="theme-switch">
+
+    <div class="dashboard-container">
+
+        <header class="main-header">
+            <div class="header-logo">
+                <i class="fa-solid fa-basket-shopping"></i>
+                <span>Orders</span>
+            </div>
+            <div class="header-nav">
+                <button>+ New Product</button>
+            </div>
+            <div class="header-profile">
+                <!-- Toggle label punyamu — moon + sun -->
+                <label for="theme-switch" class="toggle-label">
+                    <i class="fa-solid fa-moon"></i>
+                    <i class="fa-solid fa-sun"></i>
+                </label>
+            </div>
+        </header>
+
+        <div class="sub-header">
+            <div class="info-card">
+                <div class="info-card-top">
+                    <span>Total Orders</span>
+                    <div class="icon"><i class="fa-solid fa-money-bill"></i></div>
+                </div>
+                <div class="info-card-bot">43</div>
+            </div>
+            <div class="info-card">
+                <div class="info-card-top">
+                    <span>New Order</span>
+                    <div class="icon"><i class="fa-solid fa-bag-shopping"></i></div>
+                </div>
+                <div class="info-card-bot">43</div>
+            </div>
+            <div class="info-card">
+                <div class="info-card-top">
+                    <span>Delivered Order</span>
+                    <div class="icon"><i class="fa-solid fa-check"></i></div>
+                </div>
+                <div class="info-card-bot">43</div>
+            </div>
+            <div class="info-card">
+                <div class="info-card-top">
+                    <span>Canceled Order</span>
+                    <div class="icon"><i class="fa-solid fa-x"></i></div>
+                </div>
+                <div class="info-card-bot">43</div>
+            </div>
+        </div>
+
+        <div class="list">
+            <div class="action-bar">
+                <div class="action-left">
+                    <h2 class="section-title">Order List</h2>
+                </div>
+                <div class="action-right">
+                    <input type="text" class="search-input" placeholder="Search by order...">
+                    <button class="btn-export">Export To Excel</button>
+                </div>
+            </div>
+
+            <div class="filter-bar">
+                <div class="filter-bar-left">
+                    <span>Filter By</span>
+                    <div class="dropdown1">
+                        <input type="checkbox" id="toggle1">
+                        <label for="toggle1" class="btn1">Category <i class="fa-solid fa-chevron-down"></i></label>
+                        <div class="menu1">
+                            <div>Option 1</div>
+                            <div>Option 2</div>
+                            <div>Option 3</div>
+                        </div>
+                    </div>
+                    <div class="dropdown2">
+                        <input type="checkbox" id="toggle2">
+                        <label for="toggle2" class="btn2">Status <i class="fa-solid fa-chevron-down"></i></label>
+                        <div class="menu2">
+                            <div>Option 1</div>
+                            <div>Option 2</div>
+                            <div>Option 3</div>
+                        </div>
+                    </div>
+                    <div class="dropdown3">
+                        <input type="checkbox" id="toggle3">
+                        <label for="toggle3" class="btn3">Payment <i class="fa-solid fa-chevron-down"></i></label>
+                        <div class="menu3">
+                            <div>Option 1</div>
+                            <div>Option 2</div>
+                            <div>Option 3</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="filter-bar-right">
+                    <label class="toggle-filter">
+                        <input type="checkbox">
+                        <div class="slider"></div>
+                        <div class="labels">
+                            <span>Asc</span>
+                            <span>Des</span>
+                        </div>
+                    </label>
+                </div>
+            </div>
+
+            <div class="table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Order ID</th>
+                            <th>Customer</th>
+                            <th>Category</th>
+                            <th>Created At</th>
+                            <th>Payment</th>
+                            <th>Price</th>
+                            <th>Items</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>#10001</td>
+                            <td>Array</td>
+                            <td>Electronics</td>
+                            <td>01/03/25</td>
+                            <td>Credit Card</td>
+                            <td>Rp 500.000</td>
+                            <td>2</td>
+                            <td><span class="badge badge-success">Active</span></td>
+                        </tr>
+                        <tr>
+                            <td>#10002</td>
+                            <td>Ayu</td>
+                            <td>Fashion</td>
+                            <td>02/03/25</td>
+                            <td>Transfer</td>
+                            <td>Rp 250.000</td>
+                            <td>1</td>
+                            <td><span class="badge badge-danger">Inactive</span></td>
+                        </tr>
+                        <tr>
+                            <td>#10003</td>
+                            <td>Putra</td>
+                            <td>Food</td>
+                            <td>03/03/25</td>
+                            <td>COD</td>
+                            <td>Rp 150.000</td>
+                            <td>3</td>
+                            <td><span class="badge badge-success">Active</span></td>
+                        </tr>
+                        <tr>
+                            <td>#10004</td>
+                            <td>Waduh</td>
+                            <td>Books</td>
+                            <td>04/03/25</td>
+                            <td>COD</td>
+                            <td>Rp 75.000</td>
+                            <td>1</td>
+                            <td><span class="badge badge-danger">Inactive</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    </div>
+</body>
+
+</html>
